@@ -14,3 +14,128 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+TP
+
+          TechPoint One
+
+        Gestão Inteligente
+
+           Carregando...
+           --------------------------------------------------
+
+                 TP
+
+            TechPoint One
+
+Gestão Inteligente para seu Negócio
+
+Email
+
+_________________________
+
+Senha
+
+_________________________
+
+☑ Lembrar acesso
+
+[ Entrar ]
+
+──────────────
+
+Entrar com Google
+
+──────────────
+
+Esqueci minha senha
+
+Criar minha conta
+
+--------------------------------------------------
+╔══════════════════════════════════════╗
+
+Bom dia, Fabiana 👋
+
+Hoje é sábado
+
+══════════════════════════════════════
+
+💰 Faturamento
+R$ 38.250
+
+══════════════════════════════════════
+
+👥 Leads
+152
+
+══════════════════════════════════════
+
+🔧 Ordens de Serviço
+24
+
+══════════════════════════════════════
+
+📅 Agenda
+8 compromissos
+
+══════════════════════════════════════
+
+📊 Gráfico de vendas
+
+══════════════════════════════════════
+
+🔥 Funil de vendas
+
+══════════════════════════════════════
+
+🏆 Ranking da equipe
+
+══════════════════════════════════════
+
+Últimos atendimentos
+
+╚══════════════════════════════════════╝
+🏠 Dashboard
+
+👥 CRM
+
+💬 Atendimento
+
+🔧 Ordem de Serviço
+
+📦 Estoque
+
+💰 Financeiro
+
+📅 Agenda
+
+📈 Marketing
+
+📊 Relatórios
+
+🤖 IA
+
+⚙ Configurações
+
+👤 Administração
+Design
+
+Cores
+
+Azul Principal
+#2563EB
+
+Branco
+#FFFFFF
+
+Cinza Claro
+#F8FAFC
+
+Grafite
+#111827
+
+Verde
+#22C55E
+
+Vermelho
+#EF4444
